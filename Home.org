@@ -1,0 +1,23 @@
+Welcome to the fachkurs_master_2016 wiki!
+
+The wiki will contain the material on the different parts of the course.
+
+
+* Timetable
+Week 1:
+
+|        time | Tuesday                                                | Wednesday                | Thursday                      | Friday                |
+|-------------+--------------------------------------------------------+--------------------------+-------------------------------+-----------------------|
+| 10:15-11:45 | General Introduction/Exercise: Guess  a number (MF,KA) | Numpy/Scipy lecture (JU) | Numpy/Scipy exercise (JU, JH) | Data I/O + Matplotlib |
+| 12:45-14:15 | Project Introduction                                   | Project                  | Project                       | Project               |
+| 14:30-16:00 | Project                                                | Project                  | Project                       | Project               |
+| 16:15-17:45 | Project                                                | Project                  | Project                       | Project               |
+
+Week 2:
+
+|        time | Tuesday            | Wednesday          | Thursday                | Friday       |
+| 10:15-11:45 | Pandas VL (JU, ST) | Pandas VL (JU, ST) | Career Development (EK) | Project      |
+| 12:45-14:15 | Project            | Project            | Project                 | Presentation |
+| 14:30-16:00 | Project            | Project            | Project                 | Presentation |
+| 16:15-17:45 | Project            | Project            | Project                 | Presentation |
+
