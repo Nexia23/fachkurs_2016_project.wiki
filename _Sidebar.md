@@ -1,5 +1,4 @@
 * [[Home|Home]]
-* [[Project|Project]]
  * [[Translation|Translation]]
  * [[Transcription|Transcription]] 
  * [[Replication|Replication]]
