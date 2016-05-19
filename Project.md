@@ -9,7 +9,7 @@ You should form groups of two to three students to work on subtasks and implemen
 
 ### Structure
 
-The model is inspired by the structure of a model published by Karr et al. 2014 and has a three main classes:
+The model is inspired by the structure of a model published by [Karr et al. 2014](http://www.sciencedirect.com/science/article/pii/S0092867412007763) and has a three main classes:
 
 1. **Model**:
 The model object contains the simulation routine and manages the simulation process. It registers molecules and processes to simulate a whole model and lets them communicate.
