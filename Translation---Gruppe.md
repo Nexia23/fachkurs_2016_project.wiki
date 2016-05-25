@@ -1,4 +1,3 @@
-# Translation wiki-page    
 Lena, Lenny, Maxime (Jens)  -  25/05/2016
 
 ## Ideas
