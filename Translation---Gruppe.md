@@ -6,4 +6,5 @@ Lena, Lenny, Maxime (Jens)  -  25/05/2016
 * Kinetik einbauen (wie viele AA pro Zeitschritt)
 * Ribosomen produzieren (mit TRSC Gruppe?)
 * tRNA einbauen
-* Energie verbrauch einbauen
+* Falsche tRNA ('wobble')
+* Energie-Verbrauch einbauen
