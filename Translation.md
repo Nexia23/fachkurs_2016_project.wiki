@@ -21,6 +21,8 @@ Lena, Lenny, Maxime (Jens)  -  25/05/2016
 * Ribosomengröße einbauen [#1](//github.com/Nexia23/fachkurs_2016_project/issues/1)
 * START [#3](//github.com/Nexia23/fachkurs_2016_project/issues/3) und STOP [#2](//github.com/Nexia23/fachkurs_2016_project/issues/2) codon berücksichtigen
 * Kinetik einbauen (wie viele AA pro Zeitschritt)
+* Bewegen auf mRNA ohne Proteinsynthese
+* Triplets auf mRNA starten erst mit **'AUG'** START codon
 * Ribosomen produzieren (mit TRSC Gruppe?)
 * tRNA einbauen
 * Falsche tRNA ('wobble')
