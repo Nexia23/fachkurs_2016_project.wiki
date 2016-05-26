@@ -7,9 +7,22 @@
 * Read input molecules (mRNA, ribosomes, ...) 
 * Produce proteins
 
-#### Further steps
+#### Possible further steps
 * Implement ribosomes
 * Try enhance translation by adding tRNAs
 * Make translation energy (ATP) dependent
 * Add a class for protein degradation
+
+*** 
+
+Lena, Lenny, Maxime (Jens)  -  25/05/2016
+
+## Ideas
+* Ribosomengröße einbauen [#1](//github.com/Nexia23/fachkurs_2016_project/issues/1)
+* START [#3](//github.com/Nexia23/fachkurs_2016_project/issues/3) und STOP [#2](//github.com/Nexia23/fachkurs_2016_project/issues/2) codon berücksichtigen
+* Kinetik einbauen (wie viele AA pro Zeitschritt)
+* Ribosomen produzieren (mit TRSC Gruppe?)
+* tRNA einbauen
+* Falsche tRNA ('wobble')
+* Energie-Verbrauch einbauen
 
